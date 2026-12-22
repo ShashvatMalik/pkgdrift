@@ -1,0 +1,20 @@
+# Copy to .github/workflows/pkgdrift.yml in the project you want to protect.
+name: dependency check
+on:
+  pull_request:
+    paths: [package-lock.json]
+permissions:
+  contents: read
+jobs:
+  pkgdrift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/checkout@v4
+        with: { repository: ShashvatMalik/pkgdrift, path: .pkgdrift }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          git show "origin/${{ github.base_ref }}:package-lock.json" > /tmp/before.json
+          node .pkgdrift/bin/pkgdrift.js lock /tmp/before.json package-lock.json
