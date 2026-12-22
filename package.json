@@ -1,0 +1,15 @@
+{
+  "name": "pkgdrift",
+  "version": "0.1.0",
+  "description": "Flags npm updates whose behaviour changed in a way ordinary updates rarely do.",
+  "type": "module",
+  "bin": { "pkgdrift": "bin/pkgdrift.js" },
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["bin", "src", "data/model.json"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "author": "Shashvat Malik",
+  "repository": "github:ShashvatMalik/pkgdrift",
+  "license": "MIT"
+}
