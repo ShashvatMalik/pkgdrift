@@ -1,0 +1,22 @@
+chalk debug ansi-styles strip-ansi supports-color semver ms commander yargs minimist glob minimatch rimraf mkdirp fs-extra graceful-fs
+lodash underscore ramda immutable uuid nanoid qs query-string dotenv cross-env cross-spawn execa shelljs which signal-exit ora inquirer prompts enquirer
+express koa fastify body-parser cookie cors helmet morgan compression serve-static send finalhandler path-to-regexp accepts mime mime-types
+axios got node-fetch undici superagent request ky needle form-data follow-redirects https-proxy-agent agent-base socks-proxy-agent tough-cookie
+react react-dom react-router react-router-dom redux react-redux zustand jotai immer reselect prop-types classnames clsx styled-components
+vue vuex pinia vue-router svelte preact solid-js lit htmx.org alpinejs jquery d3 three chart.js
+webpack rollup vite esbuild terser uglify-js parcel postcss autoprefixer cssnano sass less tailwindcss browserslist caniuse-lite
+eslint prettier typescript ts-node tslib acorn espree esprima esquery estraverse esutils magic-string source-map source-map-support
+jest mocha chai sinon ava vitest nyc c8 jsdom cheerio puppeteer playwright-core cypress supertest nock
+mongoose mongodb mysql mysql2 pg redis ioredis sequelize knex typeorm better-sqlite3 sqlite3 level
+socket.io socket.io-client ws engine.io amqplib kafkajs mqtt nodemailer
+winston pino bunyan log4js loglevel moment dayjs date-fns luxon
+bluebird async rxjs p-limit p-queue p-map p-retry eventemitter3 events readable-stream through2 pump
+ajv joi yup zod validator jsonwebtoken jose bcrypt bcryptjs passport passport-local express-session cookie-parser
+sharp jimp canvas pngjs qrcode pdfkit exceljs xlsx papaparse csv-parse csv-stringify archiver unzipper adm-zip tar jszip yauzl
+marked markdown-it highlight.js prismjs handlebars ejs pug mustache nunjucks js-yaml yaml toml ini json5 fast-xml-parser xml2js
+chokidar fsevents nodemon concurrently husky lint-staged pm2 forever npm-run-all
+openai stripe aws-sdk @aws-sdk/client-s3 firebase firebase-admin @google-cloud/storage @octokit/rest twilio @sendgrid/mail discord.js telegraf
+@babel/core @babel/parser @babel/traverse @babel/preset-env @typescript-eslint/parser @sentry/node @opentelemetry/api @prisma/client prisma graphql apollo-server express-rate-limit
+lru-cache keyv flat-cache file-entry-cache cacheable-request node-cache memoizee fast-deep-equal deepmerge object-assign inherits safe-buffer
+bn.js elliptic crypto-js tweetnacl hash.js sha.js create-hash ethers web3 bip39
+fast-glob globby micromatch picomatch braces fill-range is-glob ignore find-up pkg-dir resolve resolve-from import-fresh
